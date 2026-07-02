@@ -1,8 +1,7 @@
 const mongoose = require('mongoose');
 
 const productSchema = mongoose.Schema({
-    image: String,
-    email: String,
+    image: Buffer,
     name: String,
     discount: {
         type: Number,
